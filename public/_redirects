@@ -1,0 +1,25 @@
+# Netlify redirects for Swindon Flat Roof
+# Legacy routes redirect to canonical URLs with 301 status
+
+# Swindon legacy routes
+/swindon-flat-roof /swindon/flat-roofing 301
+/swindon-commercial-flat-roof /swindon/commercial-flat-roofing 301
+/swindon-flat-roof-repairs /swindon/flat-roof-repair 301
+/swindon-flat-roof-replacement /swindon/flat-roof-replacement 301
+/swindon-flat-roof-inspections /swindon/flat-roof-inspection 301
+/swindon-flat-roof-leak-repair /swindon/flat-roof-leak-repair 301
+
+# Service pages legacy routes
+/services/flat-roof-repair-sw /swindon/flat-roof-repair 301
+/services/flat-roof-replacement-sw /swindon/flat-roof-replacement 301
+/services/commercial-flat-roof-sw /swindon/commercial-flat-roofing 301
+/services/flat-roof-inspection-sw /swindon/flat-roof-inspection 301
+/services/flat-roof-leak-repair-sw /swindon/flat-roof-leak-repair 301
+/services/flat-roof-membrane-sw /swindon/flat-roof-membranes 301
+/services/flat-roof-drainage-sw /swindon/flat-roof-drainage 301
+
+# Services hub redirect
+/services /swindon/flat-roofing 301
+
+# SPA fallback - must be last
+/* /index.html 200
